@@ -51,7 +51,7 @@ jobs:
           persist-credentials: false
 
       - name: Deploy til dev-gcp
-        uses: nais/deploy/actions/deploy@v2
+        uses: nais/deploy/actions/deploy@v3
         env:
           CLUSTER: dev-gcp
           RESOURCE: .nais/nais.yaml
@@ -73,7 +73,7 @@ jobs:
           persist-credentials: false
 
       - name: Deploy til prod-gcp
-        uses: nais/deploy/actions/deploy@v2
+        uses: nais/deploy/actions/deploy@v3
         env:
           CLUSTER: prod-gcp
           RESOURCE: .nais/nais.yaml
